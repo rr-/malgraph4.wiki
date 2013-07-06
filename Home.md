@@ -1,0 +1,1 @@
+Welcome to the malgraph4 wiki!
