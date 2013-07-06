@@ -30,6 +30,8 @@
 1. What to do with users that are queued, and then it turns out they do not exist on MAL?
 1. What parts should be generated statically, and what dynamically?
 1. What about user settings regarding image colours?
+1. Front end versus `Presenter`: the front end control flow should probably be done inside abstract methods of `Presenter` (and `UserPresenter`?) class.
+
 
 # Solved problems
 1. Dequeuing users:
@@ -42,6 +44,7 @@
     1. Render global data (`GlobalDataPresenter`).
 1. Front end control flow:
     1. Queue users into back end,
-    1. If cache exists, read the cache,
+    1. If cache exists, send the cache,
+    1. If cache does not exist, but user exists in local DB, render and save cache, then send the cache,
     1. Otherwise display friendly message about first-time queue.
 1. Back end operating mode - for now, let's assume it should pick up maximally `n` users every run and use control flow described above.
