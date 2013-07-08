@@ -1,15 +1,12 @@
 # Roadmap
 
-1. Finish user processor downloads
-    1. Download history
-    1. Download anime list
-    1. Download manga list
 1. Make anime/manga processor downloads
     1. Download anime
     1. Download manga
     1. Download relations
     1. Download genres
     1. Download other stuff, including user rating
+1. Add support of same URL for multiple processors, remove `flatten` and `deflatten`
 1. Add database driver
 1. Save info from processors to DB
     1. Add table schema
