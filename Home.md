@@ -17,7 +17,6 @@
 
 # Problems
 
-1. **How to remember inserted user/anime/manga IDs?**
 1. What to do with users that are queued, and then it turns out they do not exist on MAL?
 1. What parts should be generated statically, and what dynamically?
 1. What about user settings regarding image colours?
