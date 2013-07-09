@@ -1,13 +1,12 @@
 # Roadmap
 
 1. Add average user rating to media processor
-1. Add database driver
-1. Save info from processors to DB
-    1. Add table schema
-    1. Users
-    1. User stuff
-    1. Anime/manga
-    1. Anime/manga stuff.
+1. Save info from processors to DB:
+    1. User stuff,
+    1. Anime,
+    1. Anime stuff,
+    1. Manga,
+    1. Manga stuff.
 1. Add content presenters:  
     There probably should be some `Presenter` abstract class that is implemented by classes like: `UserProfilePresenter`, `GlobalDataPresenter`, ... .  
     Each of these should:
