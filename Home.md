@@ -1,7 +1,6 @@
 # Roadmap
 
 1. Add average user rating to media processor
-1. Add support of same URL for multiple processors, remove `flatten` and `deflatten`
 1. Add database driver
 1. Save info from processors to DB
     1. Add table schema
