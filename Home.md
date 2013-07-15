@@ -20,7 +20,7 @@
     1. Pick up queued users,
     1. Download their stuff and put it into DB (`UserProcessor`),
     1. Download missing or old anime/manga stuff and put it into DB (`AnimeProcessor`, `MangaProcessor`),
-    1. Render content for all users that were just downloaded (`*Presenter`),
+    1. Render content for all users that were just downloaded (`*Controller`),
     1. Render global data (`GlobalDataPresenter`).
 1. Front end control flow:
     1. Queue users into back end,
