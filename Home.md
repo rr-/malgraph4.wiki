@@ -1,13 +1,9 @@
 # Roadmap
 
-1. Add average user rating to media processor
-1. Add content presenters:  
-    There probably should be some `Presenter` abstract class that is implemented by classes like: `UserProfilePresenter`, `GlobalDataPresenter`, ... .  
-    Each of these should:
-    1. call low-level fast SQL queries,
-    1. be able to work in two modes:
-        1. dynamic - when you visit user page through your browser,
-        1. static - when it's called by back end to cache user data.
+1. Add layout.
+1. Add static controllers and views.
+1. Add controllers and views.
+1. Add local config.
 
 # Problems
 
