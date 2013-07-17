@@ -1,9 +1,7 @@
 # Roadmap
 
-1. Add layout.
-1. Add static controllers and views.
 1. Add user controllers and views.
-1. Add local config.
+1. Tweak views.
 
 # Problems
 
