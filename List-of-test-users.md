@@ -10,3 +10,5 @@
 * Long nickname: **VAMPIRE_PARAMORE**
 * Disabled profile comments: **3DPD**
 * Enabled profile comments, empty: **Saito-kuun**
+
+* Club with Polish characters: http://cdn.myanimelist.net/clubs.php?cid=4713
