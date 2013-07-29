@@ -5,7 +5,7 @@
 
 # Solved problems
 1. Dequeuing users:
-    When you visit any user page regardless whether it's cached or not, ready to be served or not - add the user to queue. Back end should pick up users from queue and immediately remove them after processing.
+    When you visit any user page regardless whether it's cached or not, ready to be served or not - add the user to queue. Back end should pick up users from queue and immediately remove them _before_ processing.
 1. Back end control flow:
     1. Pick up queued users,
     1. Download their stuff and put it into DB (`UserProcessor`),
