@@ -1,15 +1,7 @@
-# Roadmap
-
-1. Add user controllers and views.
-1. Tweak views.
-
 # Problems
 
 1. What to do with users that are queued, and then it turns out they do not exist on MAL?  
     Do quick ajax request?
-1. What parts should be generated statically, and what dynamically?
-1. What about user settings regarding image colours?
-
 
 # Solved problems
 1. Dequeuing users:
@@ -30,3 +22,5 @@
         1. Otherwise:
             1. Display friendly message that user does not exists and he was put in the processing queue.
 1. Back end operating mode - for now, let's assume it should pick up maximally `n` users every run and use control flow described above.
+1. User settings regarding image colors - when tweaking settings, bypass proxy, else read cached image
+1. Cache generation - pages shouldn't be generated in cron
