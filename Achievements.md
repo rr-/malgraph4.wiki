@@ -134,7 +134,7 @@ You've managed to survive watching so many anime without dropping any of them. Y
 
 
 ## Long runner
-Special achievement given for completing 10 or more series 150+ episodes long.
+Special achievement given for completing 10 or more series 150+ episodes long. There are 63 such anime.
 
 1. **I like them long**  
 ![a-long](http://mal.oko.im/media/img/ach/long-runner-anime.png)  
