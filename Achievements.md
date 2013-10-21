@@ -42,10 +42,8 @@ thresholds, since this genre tag is ubiquitous.
 * [Manga / No drop](#3a3cdfd9dca29846c0461c2a28386889)
 * [Manga / Old manga](#74eeb92028fd2d3e50d57c31703568fa)
 * [Manga / Long runner](#022963f2fd190247559ea1d88a160b9f)
-* [Manga / High mean score](#44b6211f6dd861bef64ed008a96f016c)
-* [Manga / Low mean score](#bf9c46a2f8a6bd71fe6ce742156d4e81)
-* [Manga / Very low mean score](#aed510950003b99659b53a8793d8f7da)
 * [Manga / Total number completed](#24c6adc2a4168b0a3b3981802b643e95)
+* [Manga / Mean score](#a400eeda61c884987bf7924a58eb7a6a)
 
 
 ## Anime achievements
@@ -436,33 +434,6 @@ Given for completing at least 15 manga that are 20+ volumes long.
 The best stories can't be told in less than 20 volumes.
 </td></tr>
 </table>&nbsp;
-<div id="44b6211f6dd861bef64ed008a96f016c"></div>
-### Manga / High mean score  
-Related to mean manga score. Three thresholds, just like for anime.
-
-<table><tr><td>![score-manga-sogood](http://mal.oko.im/media/img/ach/score-manga-sogood.png)
-</td><td>**So good I can&rsquo;t handle it**  
-Mean manga score above 8.5. Looks like you only pick the best titles to read.
-</td></tr>
-</table>&nbsp;
-<div id="bf9c46a2f8a6bd71fe6ce742156d4e81"></div>
-### Manga / Low mean score  
-
-
-<table><tr><td>![score-manga-critic](http://mal.oko.im/media/img/ach/score-manga-critic.png)
-</td><td>**Professional Critic**  
-Mean manga score below 5. Watch out, we got a critic over here.
-</td></tr>
-</table>&nbsp;
-<div id="aed510950003b99659b53a8793d8f7da"></div>
-### Manga / Very low mean score  
-
-
-<table><tr><td>![score-manga-lowest](http://mal.oko.im/media/img/ach/score-manga-lowest.png)
-</td><td>**Best I can do is 2**  
-Mean manga score below 3.0. Aren&rsquo;t you a bit too harsh?
-</td></tr>
-</table>&nbsp;
 <div id="24c6adc2a4168b0a3b3981802b643e95"></div>
 ### Manga / Total number completed  
 Basically, the same thing as anime... but for manga. Even harder to make, since we (the devs) haven't read much manga.
@@ -514,5 +485,22 @@ Read 7500 manga. How, exactly? This is not possible for normal humans.
 <tr><td>![numbers-manga-10000](http://mal.oko.im/media/img/ach/numbers-manga-10000.png)
 </td><td>**I&rsquo;ve seen it all**  
 Read 10000 manga. Ten. Thousand. Manga. An average user&rsquo;s list is shorter than your list of titles starting with &bdquo;A&rdquo; alone.
+</td></tr>
+</table>&nbsp;
+<div id="a400eeda61c884987bf7924a58eb7a6a"></div>
+### Manga / Mean score  
+Related to mean manga score. Three thresholds, just like for anime.
+
+<table><tr><td>![score-manga-sogood](http://mal.oko.im/media/img/ach/score-manga-sogood.png)
+</td><td>**So good I can&rsquo;t handle it**  
+Mean manga score above 8.5. Looks like you only pick the best titles to read.
+</td></tr>
+<tr><td>![score-manga-critic](http://mal.oko.im/media/img/ach/score-manga-critic.png)
+</td><td>**Professional Critic**  
+Mean manga score below 5. Watch out, we got a critic over here.
+</td></tr>
+<tr><td>![score-manga-lowest](http://mal.oko.im/media/img/ach/score-manga-lowest.png)
+</td><td>**Best I can do is 2**  
+Mean manga score below 3.0. Aren&rsquo;t you a bit too harsh?
 </td></tr>
 </table>&nbsp;
