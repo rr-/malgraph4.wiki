@@ -120,4 +120,4 @@ That concludes this little tutorial. If everything worked, you should be able to
 
 At first you're going to get "Unknown anime entry". With enough time this should fix on its own thanks to cron that downloads a little bit every time.
 
-If you get regular errors with cron script, it means you don't have correct API key, or your IP has been banned.
+If you regularly get errors with the queue cron script, it means you don't have correct API key, or your IP has been banned.
