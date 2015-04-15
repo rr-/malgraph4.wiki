@@ -103,6 +103,8 @@ For more options, see base config located at `src/Config.php`.
 
     rr-@burza:/srv/www/malgraph4$ crontab -e
 
+and paste the cron definitions:
+
     */5 * * * * php -f /srv/www/malgraph4/scripts/cron-queue.php
     */5 * * * * php -f /srv/www/malgraph4/scripts/cron-queue-sizes.php
     5 0 * * * php -f /srv/www/malgraph4/scripts/cron-globals.php
