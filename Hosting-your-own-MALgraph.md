@@ -73,14 +73,14 @@ Then let's paste some basic config:
 
     Config::$adminPassword = 'ZettaiRyouiki'; //admin is located at mg.example.com/a/.
 
-    //the message that appears during disasters. supports html.
+    //the message that appears during disasters; supports html.
     #Config::$maintenanceMessage =
     #[
     #        'Something bad happened. We\'ll be back soon.',
     #        'In the meantime, visit <a href="http://myanimelist.net/clubs.php?cid=30017">our club on MAL</a>.'
     #];
 
-    //the message that appearsr at the top. supports html.
+    //the message that appears at the top; supports html.
     #Config::$noticeMessage = 'MALgraph will shut down on June 1st, 2015. <a href="http://myanimelist.net/forum/?topicid=1373476">Read more here.</a>';
 
     Config::$mail = 'mg@example.com'; //contact e-mail, used in some circumstances. not sure what happens if it's empty.
