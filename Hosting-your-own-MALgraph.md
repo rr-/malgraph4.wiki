@@ -48,6 +48,11 @@ This is going to download JQuery dependencies and create necessary files.
 
     rr-@burza:/srv/www/malgraph4$ php scripts/init.php
 
+Note that this script should finish almost instantly. Other people have reported it to run seemingly forever; this is because something is broken in their CURL version. To fix this, try adding to the config in `local.php` (which is going to be described later in the tutorial) either one of the following lines:
+
+    Config::$downloaderMaxParallelJobs = 1;
+    Config::$downloaderUseMultiHandles = false;
+
 ### Granting required privileges to Apache
 
     rr-@burza:/srv/www/malgraph4$ chmod -R 0777 data/db
